@@ -1,0 +1,6 @@
+@BinCoffee.API_HostAddress = http://localhost:5276
+
+GET {{BinCoffee.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
